@@ -6,7 +6,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <h1>About</h1>
+          <h1>About <em>me</em></h1>
           <ul class="tags" style="margin-bottom:20px;">
             <li>Full Stack Developer</li>
             <li>Designer</li>
@@ -35,45 +35,63 @@
 
     <!-- My skills + What I learned at RP -->
     <section class="section-alt">
-      <div class="container grid-2">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Diploma in IT &middot; Full Stack</span>
+          <h2>What I learned at <em>RP</em></h2>
+          <p>Each skill below links to the project or certificate that shows it in action.</p>
+        </div>
+        <div class="learn-layout">
         <article class="card skills-panel">
           <div class="side-label">My Skills</div>
           <div class="skills-body">
             <!-- Edit the skill names and percentages to match your real level -->
             <div class="skill">
-              <div class="skill-head"><span>HTML &amp; CSS</span><span>85%</span></div>
+              <div class="skill-head"><span>HTML, CSS &amp; JavaScript</span><span>85%</span></div>
               <div class="skill-bar"><span style="width:85%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill-head"><span>JavaScript</span><span>70%</span></div>
-              <div class="skill-bar"><span style="width:70%"></span></div>
+              <div class="skill-head"><span>React Native</span><span>65%</span></div>
+              <div class="skill-bar"><span style="width:65%"></span></div>
             </div>
             <div class="skill">
               <div class="skill-head"><span>Back-end &amp; Databases (SQL)</span><span>65%</span></div>
               <div class="skill-bar"><span style="width:65%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill-head"><span>Adobe Illustrator</span><span>80%</span></div>
-              <div class="skill-bar"><span style="width:80%"></span></div>
+              <div class="skill-head"><span>Adobe Illustrator &amp; Photoshop</span><span>75%</span></div>
+              <div class="skill-bar"><span style="width:75%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill-head"><span>Adobe Photoshop</span><span>75%</span></div>
-              <div class="skill-bar"><span style="width:75%"></span></div>
+              <div class="skill-head"><span>Figma</span><span>70%</span></div>
+              <div class="skill-bar"><span style="width:70%"></span></div>
             </div>
           </div>
         </article>
 
-        <article class="card">
-          <h3>What I learned at RP</h3>
-          <ul class="learned-list">
-            <li>Building responsive front-end interfaces</li>
-            <li>Designing and querying relational databases</li>
-            <li>Developing server-side logic and APIs</li>
-            <li>Working in project teams with version control (Git)</li>
-            <li>Taking a project from idea to working demo</li>
-          </ul>
-          <button class="btn btn-outline" data-modal="certificates-modal">View Certificate</button>
+        <article class="card learned">
+          <!-- The list is in website.js (learnings) -->
+          <ol class="learned-list">
+            <% learnings.forEach((item) => { %>
+            <li>
+              <h4><%= item.title %></h4>
+              <p><%= item.text %></p>
+              <div class="proof">
+                <span>See it in</span>
+                <% item.proof.forEach((link) => { %>
+                <% if (link.modal) { %>
+                <button type="button" data-modal="<%= link.modal %>"><%= link.label %></button>
+                <% } else { %>
+                <a href="<%= link.href %>"><%= link.label %></a>
+                <% } %>
+                <% }) %>
+              </div>
+            </li>
+            <% }) %>
+          </ol>
+          <button class="btn" data-modal="certificates-modal">View Certificates (<%= certificates.length %>)</button>
         </article>
+        </div>
       </div>
     </section>
 
@@ -98,7 +116,7 @@
             <p>I volunteered at RP's IS Welcome Programme, helping new international students feel at home and settle into campus life, from their first welcome session to getting to know their new school.</p>
           </article>
           <article class="card activity">
-            <img class="activity-photo" src="/images/competition.jpg" alt="Our MARLIN aquatic robot with thrusters and a front gate" />
+            <img class="activity-photo" src="/images/robot-x.jpg" alt="Our MARLIN aquatic robot with thrusters and a front gate" />
             <div class="meta">Via RP &middot; 2026 &middot; Ongoing</div>
             <h3>MARLIN 2026 Robotics Competition</h3>
             <p>Through RP, I joined a team competing in MARLIN 2026 "Link Lockdown", an aquatic robotics challenge. We are building and programming a water robot that completes tasks in a pool, both autonomously and by remote control. The competition is still ongoing.</p>
@@ -129,9 +147,11 @@
       </div>
       <div class="modal-body">
         <ul>
-          <li>Achievement #1 — Participating in MARLIN 2026 Robotics Competition</li>
-          <li>Achievement #2 — Named Crew of the Month at McDonald's</li>
-          <li>Achievement #3 — Completed multiple online courses and obtained certifications</li>
+          <li><strong>Engineering Award (1st), Division A</strong> — Trident-X Maritime Robotics Challenge 2026</li>
+          <li><strong>3rd Runner-Up, Division A</strong> — Trident-X Maritime Robotics Challenge 2026</li>
+          <li><strong>Crew of the Month</strong> — McDonald's, September 2026</li>
+          <li><strong>CSS (Basic) &amp; JavaScript (Basic)</strong> — HackerRank certifications, 2026</li>
+          <li><strong>Food Safety and Hygiene (WSQ)</strong> — SkillsFuture Singapore, 2025</li>
         </ul>
       </div>
     </div>

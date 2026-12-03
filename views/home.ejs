@@ -7,7 +7,7 @@
       <div class="container hero-grid">
         <div>
           <span class="eyebrow">Who am I?</span>
-          <h1>Hi, I'm Thet Mon Linn.</h1>
+          <h1>Hi, I'm <em>Thet Mon Linn</em>.</h1>
           <p class="hero-lead">
             A second-year Diploma in Information Technology student at Republic Polytechnic,
             specialising in Full Stack Development. I build things end to end — from the interface
@@ -41,21 +41,51 @@
               <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
               <div class="carousel-track">
                 <div class="carousel-slide">
+                  <span class="slide-label">Development</span>
                   <h4>Full Stack Development</h4>
                   <p>Front-end interfaces, back-end logic and databases — I enjoy following a feature all the way through.</p>
+                  <a class="slide-link" href="/portfolio/findback">See FindBack &rarr;</a>
                 </div>
                 <div class="carousel-slide">
+                  <span class="slide-label">Design</span>
                   <h4>Design with Illustrator &amp; Photoshop</h4>
                   <p>I approach projects with both a developer's and a designer's eye, so what I build works well and looks intentional.</p>
+                  <a class="slide-link" href="/portfolio/green-economy">See SG Green Plan 2030 &rarr;</a>
                 </div>
                 <div class="carousel-slide">
+                  <span class="slide-label">UI/UX</span>
+                  <h4>Prototyping in Figma</h4>
+                  <p>I plan the user's journey page by page and link the screens into a clickable, high-fidelity prototype before any code is written.</p>
+                  <a class="slide-link" href="/portfolio/bloom-and-thread">See Bloom &amp; Thread &rarr;</a>
+                </div>
+                <div class="carousel-slide">
+                  <span class="slide-label">Teamwork</span>
+                  <h4>Award-winning teamwork</h4>
+                  <p>With my RP team, I competed in the Trident-X Maritime Robotics Challenge 2026 and won the Division A Engineering Award, placing 3rd Runner-Up overall.</p>
+                  <a class="slide-link" href="/about">See my achievements &rarr;</a>
+                </div>
+                <div class="carousel-slide">
+                  <span class="slide-label">Leadership</span>
+                  <h4>Student leader &amp; volunteer</h4>
+                  <p>As an Orientation Programme student leader and an IS Welcome Programme volunteer, I help new students feel at home at RP.</p>
+                  <a class="slide-link" href="/about">See my activities &rarr;</a>
+                </div>
+                <div class="carousel-slide">
+                  <span class="slide-label">Work ethic</span>
+                  <h4>Balancing work &amp; study</h4>
+                  <p>I've worked part-time at McDonald's since July 2025 alongside my studies, and was named Crew of the Month for my hard work.</p>
+                  <a class="slide-link" href="/about">Read more &rarr;</a>
+                </div>
+                <div class="carousel-slide">
+                  <span class="slide-label">Next step</span>
                   <h4>Where I'm heading</h4>
                   <p>Growing into a developer role after graduation, while taking on freelance software work on the side.</p>
+                  <a class="slide-link" href="/contact">Let's talk &rarr;</a>
                 </div>
               </div>
               <button class="carousel-btn next" aria-label="Next">&#8250;</button>
             </div>
-            <div class="carousel-dots"><span></span><span></span><span></span></div>
+            <div class="carousel-dots"></div>
             <a class="btn btn-outline" href="/about">View More</a>
           </article>
 
@@ -67,14 +97,16 @@
               <div class="carousel-track">
                 <% projects.forEach((project) => { %>
                 <div class="carousel-slide">
-                  <h4>#<%= project.number %> <%= project.title %></h4>
+                  <span class="slide-label">#<%= project.number %> &middot; <%= project.category %></span>
+                  <h4><%= project.title %></h4>
                   <p><%= project.summary %></p>
+                  <a class="slide-link" href="/portfolio/<%= project.slug %>">View project &rarr;</a>
                 </div>
                 <% }) %>
               </div>
               <button class="carousel-btn next" aria-label="Next">&#8250;</button>
             </div>
-            <div class="carousel-dots"><% projects.forEach(() => { %><span></span><% }) %></div>
+            <div class="carousel-dots"></div>
             <a class="btn btn-outline" href="/portfolio">View More</a>
           </article>
         </div>

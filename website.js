@@ -99,20 +99,80 @@ const projects = [
       { src: "/images/contact%20page.png", caption: "Contact" },
     ],
   },
+  {
+    number: 4,
+    slug: "bloom-and-thread",
+    category: "UI/UX Design",
+    title: "Bloom & Thread — Sustainable Fashion Store",
+    summary: "My very first website designed in Figma: an interactive hi-fi prototype of an online store for sustainable fashion, from browsing to checkout.",
+    tags: ["Figma", "UI/UX Design", "Prototyping", "E-commerce"],
+    image: "/images/bloom-thread.jpg",
+    video: "/files/bloom&thread.mp4",
+    overview: "Bloom & Thread is an online clothing store for sustainable fashion, with the tagline \"Wear Beautifully, Live Consciously.\" The design covers a complete shopping journey: a home page with featured collections, new arrivals and the brand's eco-friendly values, a Shop All page with filters for category, material and price, a product page with an image carousel and size and colour options, a shopping cart, and a step-by-step checkout that ends with an order confirmation.",
+    role: "This was my very first website designed in Figma. I designed the pages, the layout and the visual style myself, and linked the screens into a clickable prototype so the whole shopping flow can be tried out, as shown in the walkthrough video above.",
+    process: "I started from the shopping journey a customer would take and designed one page for each step: discover, browse, view a product, add to cart, and check out. I chose a calm forest-green and cream palette with an elegant serif for headings to match the brand's natural, eco-friendly feel, and kept the same header, product cards and footer across every page so the store feels consistent. Finally, I connected the screens with Figma's prototyping tools, including the product image carousel and the order confirmation pop-up.",
+    learned: "Designing a full e-commerce flow taught me to think about how pages connect, not just how each one looks. Building the prototype showed me how to plan reusable elements like product cards and buttons, and it gave me a much clearer picture of what a developer needs before turning a design into a real website.",
+    type: "Figma prototype",
+    timeline: "2026",
+    team: "Solo",
+    demoUrl: "",
+    githubUrl: "",
+  },
 ];
 
 // ---------- My certificates (files are in public/certificates/, newest first) ----------
 const certificates = [
+  { title: "Trident-X Division A Engineering Award (1st)", issuer: "Trident-X Maritime Robotics Challenge", date: "2026", file: "trident-x-engineering-award.pdf", image: "trident-x-engineering-award.jpg" },
+  { title: "Trident-X Division A 3rd Runner-Up", issuer: "Trident-X Maritime Robotics Challenge", date: "2026", file: "trident-x-3rd-runner-up.pdf", image: "trident-x-3rd-runner-up.jpg" },
+  { title: "Trident-X Certificate of Participation", issuer: "Trident-X Maritime Robotics Challenge", date: "2026", file: "trident-x-participation.pdf", image: "trident-x-participation.jpg" },
   { title: "CSS (Basic)", issuer: "HackerRank", date: "Nov 2026", file: "css certificate.pdf", image: "css-basic.jpg" },
   { title: "JavaScript (Basic)", issuer: "HackerRank", date: "Nov 2026", file: "javascript_basic certificate.pdf", image: "javascript-basic.jpg" },
-  { title: "Building a Website with Node.js and Express.js", issuer: "LinkedIn Learning", date: "Aug 2026", file: "CertificateOfCompletion_Building a Website with Node.js and Express.js.pdf", image: "building-a-website-with-node-js-and-express-js.jpg" },
-  { title: "JavaScript: Web Form Programming", issuer: "LinkedIn Learning", date: "Jul 2026", file: "CertificateOfCompletion_JavaScript Web Form Programming.pdf", image: "javascript-web-form-programming.jpg" },
-  { title: "Programming Foundations: APIs and Web Services", issuer: "LinkedIn Learning", date: "Jul 2026", file: "CertificateOfCompletion_Programming Foundations APIs and Web Services 2019.pdf", image: "programming-foundations-apis-and-web-services-2019.jpg" },
-  { title: "Create a Quick, Clean, and Cheap Website with Bootstrap Templates", issuer: "LinkedIn Learning", date: "Jun 2026", file: "CertificateOfCompletion_Create a Quick Clean and Cheap Website with Bootstrap Templates.pdf", image: "create-a-quick-clean-and-cheap-website-with-bootstrap-templates.jpg" },
-  { title: "JavaScript: Enhancing the DOM", issuer: "LinkedIn Learning", date: "Jun 2026", file: "CertificateOfCompletion_JavaScript Enhancing the DOM.pdf", image: "javascript-enhancing-the-dom.jpg" },
-  { title: "Illustrator 2023 Quick Start", issuer: "LinkedIn Learning", date: "May 2026", file: "CertificateOfCompletion_Illustrator 2023 Quick Start.pdf", image: "illustrator-2023-quick-start.jpg" },
-  { title: "Python Object-Oriented Programming", issuer: "LinkedIn Learning", date: "Feb 2026", file: "CertificateOfCompletion_Python ObjectOriented Programming.pdf", image: "python-objectoriented-programming.jpg" },
-  { title: "Python for Data Visualization", issuer: "LinkedIn Learning", date: "Dec 2025", file: "CertificateOfCompletion_Python for Data Visualization.pdf", image: "python-for-data-visualization.jpg" },
+  { title: "Food Safety and Hygiene (WSQ)", issuer: "SkillsFuture Singapore", date: "Aug 2025", file: "Food Safety and Hygiene-1.pdf", image: "food-safety-and-hygiene.jpg" },
+];
+
+// ---------- What I learned at RP (About page) ----------
+// "proof" links point to the work that shows each skill.
+// Use href for a page link, or modal: "certificates-modal" to open the certificates pop-up.
+const learnings = [
+  {
+    title: "Front-end foundations",
+    text: "Writing clean, responsive HTML, CSS and JavaScript, and laying out pages that work on every screen size.",
+    proof: [
+      { label: "CSS & JavaScript certificates", modal: "certificates-modal" },
+      { label: "This portfolio site", href: "/home" },
+    ],
+  },
+  {
+    title: "Server-side development & deployment",
+    text: "Building Node.js and Express apps with routes, forms and EJS templates, then deploying them to a live URL on Render.",
+    proof: [
+      { label: "Glow-Up Planner", href: "/portfolio/glow-up-planner" },
+      { label: "FindBack", href: "/portfolio/findback" },
+    ],
+  },
+  {
+    title: "Databases & full CRUD",
+    text: "Designing MySQL tables and writing create, read, update and delete queries, with log-in sessions and photo uploads.",
+    proof: [{ label: "FindBack", href: "/portfolio/findback" }],
+  },
+  {
+    title: "Teamwork on real projects",
+    text: "Splitting work into features, building on a shared codebase, and communicating clearly so every part fits together.",
+    proof: [
+      { label: "FindBack", href: "/portfolio/findback" },
+      { label: "Trident-X awards", modal: "certificates-modal" },
+    ],
+  },
+  {
+    title: "Visual design & branding",
+    text: "Turning a brief into a brand: mood boards, colour and type systems, a custom logo and icon set in Illustrator and Photoshop.",
+    proof: [{ label: "SG Green Plan 2030", href: "/portfolio/green-economy" }],
+  },
+  {
+    title: "UI/UX design & prototyping",
+    text: "Planning a user journey page by page and linking screens into a clickable, high-fidelity prototype in Figma.",
+    proof: [{ label: "Bloom & Thread", href: "/portfolio/bloom-and-thread" }],
+  },
 ];
 
 // ---------- Page routes ----------
@@ -125,7 +185,7 @@ app.get("/home", (req, res) => {
 });
 
 app.get("/about", (req, res) => {
-  res.render("about", { title: "About | Thet Mon Linn", page: "about", certificates });
+  res.render("about", { title: "About | Thet Mon Linn", page: "about", certificates, learnings });
 });
 
 app.get("/portfolio", (req, res) => {

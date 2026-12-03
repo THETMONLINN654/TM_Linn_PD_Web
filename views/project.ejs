@@ -14,6 +14,13 @@
           <% project.tags.forEach((tag) => { %><li><%= tag %></li><% }) %>
         </ul>
 
+        <% if (project.video) { %>
+        <!-- Prototype walkthrough video (the cover image shows until play is pressed) -->
+        <video class="project-video" controls preload="none" playsinline poster="<%= project.image %>">
+          <source src="<%= encodeURI(project.video) %>" type="video/mp4" />
+          Your browser can't play this video. <a href="<%= encodeURI(project.video) %>">Download it instead</a>.
+        </video>
+        <% } else { %>
         <div class="project-thumb" style="border-radius:var(--radius); margin:36px 0; overflow:hidden;">
           <% if (project.image) { %>
           <img src="<%= project.image %>" alt="Screenshot of <%= project.title %>" />
@@ -21,6 +28,7 @@
           #<%= project.number %>
           <% } %>
         </div>
+        <% } %>
 
         <div class="project-detail-grid">
           <div>
